@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f7ff; /* Changed background color */
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    font-style: italic; /* Make all text italic */
+}
+
+h1 {
+    color: #007acc;
+}
+
+img {
+    border-radius: 10px;
+    border: 3px solid #007acc; /* Added border around image */
+}
